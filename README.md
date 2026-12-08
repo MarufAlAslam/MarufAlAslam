@@ -27,7 +27,11 @@
 
 ### 🐼 About Me :
 
-As a Lead Web Developer at Bloxley Inc., USA, I have the opportunity to work in a dynamic and challenging environment. I'm part of a team that is dedicated to creating innovative solutions for the fintech industry. My role involves collaborating with cross-functional teams to develop and maintain various software applications that enhance the company's online platform.
+📍 Currently based in **Dortmund, Germany** 🇩🇪
+
+🎓 Master's student in **Automation and Robotics** at **TU Dortmund** (since October 2026)
+
+Until August 2026, I worked as a Lead Web Developer at Bloxley Inc., USA (remote), in a dynamic and challenging environment. I was part of a team dedicated to creating innovative solutions for the fintech industry, collaborating with cross-functional teams to develop and maintain software applications, shaping scalable architecture, and coordinating and mentoring the developer team.
 
 In addition, I previously worked as a Software Developer at Taskco Digital, where I contributed to the development of cutting-edge solutions. My role at Taskco helped refine my skills in building scalable applications and further deepened my expertise in the tech industry.
 
@@ -40,7 +44,7 @@ I'm always excited about the challenges and opportunities that come with softwar
 
 ### 😎 Skillset :
 
-Programming Languages: `C` `C++` `HTML` `CSS` `JavaScript` `TypeScript` `PHP` `Dart`
+Programming Languages: `C` `C++` `HTML` `CSS` `JavaScript` `TypeScript` `PHP` `Python` `Dart`
 
 CSS Frameworks/Libraries: `Bootstrap` `Tailwind`
 
@@ -58,8 +62,21 @@ Comfortable:  `CSS Media Query` `Both Flexbox and Grid Systems`
 
 Familiar with: `Redux` `Context API` `Node.js` `React Native`
 
-Tools: `VS code` `Git GitHub` `BitBucket` `CLI` `Terminal` `Vercel` `Browsers` `NPM` `Chrome Dev Tool` `Postman` `Netlify` `JadeWits CMS` `Express Generator` `Web Mail` `Trello` `Jira` `MS Teams`
+Tools: `VS code` `Git GitHub` `BitBucket` `CLI` `Terminal` `Docker` `Vercel` `Browsers` `NPM` `Chrome Dev Tool` `Postman` `Netlify` `JadeWits CMS` `Express Generator` `Web Mail` `Trello` `Jira` `MS Teams`
 
+
+<hr>
+
+### 🎓 Education:
+
+| # | Degree | Institution | Period | Location |
+| ------------- | ------------- | ---------- | ---------- | ---------- |
+| 1  | M.Sc. Automation and Robotics  | TU Dortmund | October, 2026 – Present | Dortmund, Germany |
+| 2  | B.Sc. Computer Science  | Patuakhali Science and Technology University | 2017 – 2022 | Patuakhali, Bangladesh |
+
+* B.Sc. Thesis: Image recognition for fruits and vegetables using MobileNet and EfficientDet
+
+**Languages:** Bengali (native), English (C1 speaking/reading, B2 writing), German (A1)
 
 <hr>
 
@@ -67,7 +84,7 @@ Tools: `VS code` `Git GitHub` `BitBucket` `CLI` `Terminal` `Vercel` `Browsers` `
 
 | # | Job Title | Company Name | Start Date | End Date | Location |
 | ------------- | ------------- | ---------- | ---------- | ---------- | ---------- |
-| 1  | Lead Web Developer  | Bloxley Inc. | February, 2025 | --- | Wilmington, USA |
+| 1  | Lead Web Developer  | Bloxley Inc. | February, 2025 | August, 2026 | Remote, USA |
 | 2  | Top Rated Web Developer  | Fiverr | October, 2020 | --- | Freelance |
 | 3  | Frontend & Mobile App Developer  | Azzin LLC. | September, 2024 | April, 2025 | Texas, USA |
 | 4  | Software Developer  | Taskco Digital | August, 2024 | March, 2025 | Dhaka, Bangladesh |
