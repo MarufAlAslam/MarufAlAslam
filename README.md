@@ -82,19 +82,6 @@ Languages: `German` (learning, currently A1)
 
 <hr>
 
-### 🎓 Education:
-
-| # | Degree | Institution | Period | Location |
-| ------------- | ------------- | ---------- | ---------- | ---------- |
-| 1  | M.Sc. Automation and Robotics  | TU Dortmund | October, 2026 – Present | Dortmund, Germany |
-| 2  | B.Sc. Computer Science  | Patuakhali Science and Technology University | 2017 – 2022 | Patuakhali, Bangladesh |
-
-* B.Sc. Thesis: Image recognition for fruits and vegetables using MobileNet and EfficientDet
-
-**Languages:** Bengali (native), English (C1 speaking/reading, B2 writing), German (A1)
-
-<hr>
-
 ### 👨‍💼Experiences:
 
 | # | Job Title | Company Name | Start Date | End Date | Location |
@@ -111,6 +98,27 @@ Languages: `German` (learning, currently A1)
 
 * RWD = Responsive Web Design & Development
 * LEDP = Learning & Earning Development Project (Under ICT Ministry, Bangladesh)
+
+<hr>
+
+### 🎓 Education:
+
+| # | Degree | Institution | Period | Location |
+| ------------- | ------------- | ---------- | ---------- | ---------- |
+| 1  | M.Sc. Automation and Robotics  | TU Dortmund | October, 2026 – Present | Dortmund, Germany |
+| 2  | B.Sc. Computer Science  | Patuakhali Science and Technology University | 2017 – 2022 | Patuakhali, Bangladesh |
+
+* B.Sc. Thesis: Image recognition for fruits and vegetables using MobileNet and EfficientDet
+
+<hr>
+
+### 🌐 Languages:
+
+| # | Language | Level |
+| ------------- | ------------- | ---------- |
+| 1  | Bengali  | Native |
+| 2  | English  | C1 (speaking/reading), B2 (writing) |
+| 3  | German  | A1 (self-assessed) |
 
 <hr>
 
@@ -181,38 +189,24 @@ Languages: `German` (learning, currently A1)
 </div>
 <hr>
 
-<div style="text-align: center;">
-  <a href="https://drive.google.com/file/d/1i-h1LbFfnMgMk3GhFGzP2ipwkGU4JnxL" style="text-decoration: none"  target="_blank">
- <img src="https://i.ibb.co/SrqYy2L/btn.png" style="display:block;margin-top:20px;margin-left:auto;margin-right:auto;width:300px;max-width:80%;height:auto;" alt="dnld" border="0">
-  </a>
-  <a href="https://www.buymeacoffee.com/webdevmaruf" target="_blank" style="text-decoration: none"><img src="https://miro.medium.com/v2/resize:fit:1400/1*VJdus0nKuy1uNoByh5BN3w.png" alt="Buy Me A Coffee" style="display:block;margin-top:20px;margin-left:auto;margin-right:auto;width:220px;max-width:80%;height:auto;" ></a>
-</div>
-
-<hr>
-
 ### 🔥 My GitHub Stats :
 
-<div align="left">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=marufalaslam&show_icons=true&theme=vue-dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="44%" height="100%" alt="Github STat"/> -->
-  <img src="http://github-readme-streak-stats.herokuapp.com?user=marufalaslam&theme=vue-dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="46.7%" height="100%" alt="Github STat"/>
-<!--   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarufAlAslam&layout=compact&theme=cobalt&hide_border=true" width="25%" height="100%" alt="Github STat"/> -->
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marufalaslam&theme=github_dark" height="165" alt="GitHub Stats"/>
+  &nbsp;
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=marufalaslam&background=0d1117&border=2e343b&stroke=2e343b&ring=0366d6&fire=0366d6&currStreakNum=0366d6&currStreakLabel=0366d6&sideNums=8b949e&sideLabels=8b949e&dates=8b949e&date_format=M%20j%5B%2C%20Y%5D" height="165" alt="GitHub Streak Stats"/>
 </div>
 
 <hr>
 
-<br>
+### 🤝 Let's Connect :
+
 <div id="badges" align="center">
-   <a href="https://www.fiverr.com/webdevmaruf" style="text-decoration: none" target="_blank">
-    <img src="https://img.shields.io/badge/Fiverr-darkgreen?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr Badge"/>
-   </a>
-  <a href="https://www.linkedin.com/in/webdevmaruf/" style="text-decoration: none"  target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.youtube.com/@webdevmaruf" style="text-decoration: none"  target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
-  </a>
-  <a href="https://twitter.com/Maruf23350252" style="text-decoration: none"  target="_blank">
-  <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
-   <br>
+  <a href="https://drive.google.com/file/d/1i-h1LbFfnMgMk3GhFGzP2ipwkGU4JnxL" target="_blank"><img src="https://img.shields.io/badge/My%20Resume-16A34A?style=for-the-badge&logo=googledrive&logoColor=white" alt="My Resume Badge"/></a>
+  <a href="https://www.linkedin.com/in/webdevmaruf/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>
+  <a href="https://www.fiverr.com/webdevmaruf" target="_blank"><img src="https://img.shields.io/badge/Fiverr-darkgreen?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr Badge"/></a>
+  <a href="https://www.instagram.com/nomadic.maruf" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/></a>
+  <a href="https://www.youtube.com/@webdevmaruf" target="_blank"><img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/></a>
+  <a href="https://x.com/Maruf23350252" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Badge"/></a>
+  <a href="https://www.buymeacoffee.com/webdevmaruf" target="_blank"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me A Coffee Badge"/></a>
 </div>
